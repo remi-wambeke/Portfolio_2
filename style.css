@@ -479,6 +479,38 @@ section {
   color: #fff;
 }
 
+/* ── PROJECT BADGE ── */
+.project-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.6rem;
+  color: var(--orange);
+  background: var(--orange-dim);
+  border: 1px solid var(--orange-border);
+  padding: 0.2rem 0.55rem;
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  width: fit-content;
+  margin-top: -0.25rem;
+}
+
+/* ── FEATURED CARD ── */
+.project-card--featured {
+  grid-column: 1 / -1;
+  border-color: var(--orange-border);
+  background: linear-gradient(135deg, var(--bg2) 0%, rgba(255, 123, 0, 0.04) 100%);
+}
+
+.project-card--featured::before {
+  transform: scaleX(1);
+}
+
+.project-card--featured .project-desc {
+  max-width: 72ch;
+}
+
 /* ── FOOTER ── */
 footer {
   text-align: center;
